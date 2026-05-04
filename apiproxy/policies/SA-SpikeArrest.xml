@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<SpikeArrest name="SA-SpikeArrest">
+    <DisplayName>SA-SpikeArrest</DisplayName>
+    <!--
+        10 requests per minute = 1 request allowed every 6 seconds.
+        Protects the backend from burst traffic.
+    -->
+    <Rate>10pm</Rate>
+    <UseEffectiveCount>true</UseEffectiveCount>
+</SpikeArrest>

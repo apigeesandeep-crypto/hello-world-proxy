@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-SetRequestHeaders">
+    <DisplayName>AM-SetRequestHeaders</DisplayName>
+    <AssignTo createNew="false" type="request"/>
+    <Set>
+        <Headers>
+            <Header name="X-Correlation-ID">{messageid}</Header>
+            <Header name="X-Forwarded-By">apigee-gateway</Header>
+            <Header name="X-Forwarded-For">{client.ip}</Header>
+        </Headers>
+    </Set>
+    <Remove>
+        <Headers>
+            <Header name="X-Internal-Token"/>
+        </Headers>
+    </Remove>
+</AssignMessage>

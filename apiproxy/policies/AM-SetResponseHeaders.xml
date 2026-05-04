@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage name="AM-SetResponseHeaders">
+    <DisplayName>AM-SetResponseHeaders</DisplayName>
+    <AssignTo createNew="false" type="response"/>
+    <Set>
+        <Headers>
+            <Header name="Access-Control-Allow-Origin">*</Header>
+            <Header name="Access-Control-Allow-Methods">GET, POST, OPTIONS</Header>
+            <Header name="Access-Control-Allow-Headers">Content-Type, Authorization</Header>
+            <Header name="X-Content-Type-Options">nosniff</Header>
+            <Header name="X-Frame-Options">DENY</Header>
+            <Header name="X-Correlation-ID">{messageid}</Header>
+        </Headers>
+    </Set>
+</AssignMessage>

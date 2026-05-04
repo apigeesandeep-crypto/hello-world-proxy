@@ -1,0 +1,10 @@
+{
+    "name": "hello-world-proxy",
+    "version": "1.0.0",
+    "scripts": {
+        "lint":"apigeelint -s apiproxy/ -f table.js --profile apigeex"
+    },
+    "devDependencies": {
+        "apigeelint": "^2.35.0"
+    }
+}
