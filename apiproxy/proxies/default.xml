@@ -12,12 +12,12 @@
     </PreFlow>
  
     <Flows>
-        <Flow name="GetHello">
-            <Condition>(proxy.pathsuffix MatchesPath "/hello") and (request.verb = "GET")</Condition>
+        <Flow name="GetJson">
+            <Condition>(proxy.pathsuffix MatchesPath "/json") and (request.verb = "GET")</Condition>
             <Request/><Response/>
         </Flow>
-        <Flow name="GetHealth">
-            <Condition>(proxy.pathsuffix MatchesPath "/health") and (request.verb = "GET")</Condition>
+        <Flow name="GetXML">
+            <Condition>(proxy.pathsuffix MatchesPath "/xml") and (request.verb = "GET")</Condition>
             <Request/><Response/>
         </Flow>
         <Flow name="UnknownResource">
