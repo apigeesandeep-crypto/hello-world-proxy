@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="1" name="hello-world">
+    <DisplayName>Hello World Proxy</DisplayName>
+    <Description>Practice proxy for Apigee CI/CD pipeline</Description>
+    <Basepaths>/hello-world/v1</Basepaths>
+</APIProxy>
